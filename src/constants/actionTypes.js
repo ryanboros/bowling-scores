@@ -1,0 +1,11 @@
+export const GET_BOWLERS = 'GET_BOWLERS';
+export const GET_BOWLERS_SUCCESS = 'GET_BOWLERS_SUCCESS';
+export const GET_BOWLERS_FAILED = 'GET_BOWLERS_FAILED';
+
+export const GET_SCORES = 'GET_SCORES';
+export const GET_SCORES_SUCCESS = 'GET_SCORES_SUCCESS';
+export const GET_SCORES_FAILED = 'GET_SCORES_FAILED';
+
+export const SELECT_BOWLER = 'SELECT_BOWLER';
+export const SET_BOWLER = 'SET_BOWLER';
+export const SET_SCORES = 'SET_SCORES';
